@@ -1,3 +1,3 @@
 # Contents
-- [Home](Home.md)
-- [Reference](Reference.md)
+- [Home](Home)
+- [Reference](Reference)
